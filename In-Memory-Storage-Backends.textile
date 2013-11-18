@@ -1,4 +1,4 @@
-All of the primary "storage backends for Titan": persist the data durably to disk. 
+All of the primary "storage backends for Titan":https://github.com/thinkaurelius/titan/wiki/Storage-Backend-Overview persist the data durably to disk. 
 This is has two primary benefits:
 
 * Parts of the graph that are not accessed frequently can be held on disk and not in RAM which significantly reduces the cost of storing large graphs.
