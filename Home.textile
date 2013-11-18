@@ -4,7 +4,7 @@ This repository contains additional, experimental components for the "Titan Grap
 
 The components of the experimental Titan repository are not released to Maven and must be build locally to use. This requires building the main "Titan repository":https://github.com/thinkaurelius/titan first. For more information, please follow the "build instructions":https://github.com/thinkaurelius/titan/wiki/Building-Titan of the main Titan repository.
 
-<br /><br />
+<br />
 
 * Storage Backends
 ** [[Using Hazelcast]]
