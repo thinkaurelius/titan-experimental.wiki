@@ -11,7 +11,7 @@ Since Hazelcast runs in the same JVM as Titan, connecting the two only requires 
 ```java
 Configuration conf = new BaseConfiguration();
 conf.setProperty("storage.directory", "/tmp/graph");
-conf.setProperty("storage.backend", "hazelcastcache");
+conf.setProperty("storage.backend", "hazelcast");
 TitanGraph graph = TitanFactory.open(conf);
 ```
 
