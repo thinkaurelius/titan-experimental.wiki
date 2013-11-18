@@ -1,4 +1,4 @@
-[[images/titan-logo.png|width=420px|align=left|float]] 
+[[https://raw.github.com/wiki/thinkaurelius/titan/images/titan-logo.png|width=420px|align=left|float]] 
 
 This repository contains additional, experimental components for the "Titan Graph Database":http://titan.thinkaurelius.com. Please refer to the "Titan project":http://titan.thinkaurelius.com for the official Titan documentation and support. The components in this repository are not currently supported and considered experimental. We provide these components to the public for experimentation purposes only and they may no longer be under active development. 
 
