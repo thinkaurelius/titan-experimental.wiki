@@ -21,7 +21,7 @@ Currently, the Hazelcast storage backend adapter stores some properties in local
 
 h2. Hazelcast Specific Configuration
 
-In addition to the general "Titan Graph Configuration":Graph-Configuration, there are the following Hazelcast specific Titan configuration options:
+In addition to the general "Titan Graph Configuration":https://github.com/thinkaurelius/titan/wiki/Graph-Configuration, there are the following Hazelcast specific Titan configuration options:
 
 |_. Option |_. Description |_. Value |_. Default |_. Modifiable |
 | storage.transactions | Enables transactions and detects conflicting database operations. *CAUTION:* While disabling transactions can lead to better performance it can cause to inconsistencies and even corrupt the database if multiple Titan instances interact with the same Hazelcast grid. | _true_ or _false_ | _true_ | yes |
