@@ -7,5 +7,6 @@ The components of the experimental Titan repository are not released to Maven an
 <br />
 
 * Storage Backends
-** [[Using Hazelcast]]
-** [[Using Infinispan]]
+** [[In-Memory Storage Backends]]
+*** [[Using Hazelcast]]
+*** [[Using Infinispan]]
